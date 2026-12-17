@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Pack de vectores para destapadores en VCarve y Aspire">
+  <rect width="600" height="420" fill="#0F172A"/>
+  <g stroke="#1E293B" stroke-width="1.5">
+    <path d="M0 60 H600 M0 120 H600 M0 180 H600 M0 240 H600 M0 300 H600 M0 360 H600"/>
+    <path d="M60 0 V420 M120 0 V420 M180 0 V420 M240 0 V420 M300 0 V420 M360 0 V420 M420 0 V420 M480 0 V420 M540 0 V420"/>
+  </g>
+  <!-- Nested bottle opener toolpaths -->
+  <g transform="translate(80, 75)" fill="none" stroke="#F59E0B" stroke-width="2.5">
+    <rect x="0" y="0" width="205" height="70" rx="35"/>
+    <circle cx="40" cy="35" r="20" stroke="#38BDF8"/>
+    <rect x="235" y="0" width="205" height="70" rx="35"/>
+    <circle cx="275" cy="35" r="20" stroke="#38BDF8"/>
+    <rect x="0" y="95" width="205" height="70" rx="35"/>
+    <circle cx="40" cy="130" r="20" stroke="#38BDF8"/>
+    <rect x="235" y="95" width="205" height="70" rx="35"/>
+    <circle cx="275" cy="130" r="20" stroke="#38BDF8"/>
+    <rect x="0" y="190" width="205" height="70" rx="35"/>
+    <circle cx="40" cy="225" r="20" stroke="#38BDF8"/>
+    <rect x="235" y="190" width="205" height="70" rx="35"/>
+    <circle cx="275" cy="225" r="20" stroke="#38BDF8"/>
+  </g>
+  <g transform="translate(185, 360)" font-family="sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="66" height="28" rx="6" fill="#B45309"/>
+    <text x="33" y="19" text-anchor="middle" fill="#FFFFFF">CRV</text>
+    <rect x="78" y="0" width="66" height="28" rx="6" fill="#1E293B" stroke="#F59E0B"/>
+    <text x="111" y="19" text-anchor="middle" fill="#FDE68A">SVG</text>
+    <rect x="156" y="0" width="66" height="28" rx="6" fill="#1E293B" stroke="#38BDF8"/>
+    <text x="189" y="19" text-anchor="middle" fill="#BAE6FD">DXF</text>
+  </g>
+</svg>

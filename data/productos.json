@@ -1,0 +1,28 @@
+[
+  {
+    "id": "destapador-madera-inserto",
+    "tipo": "fisico",
+    "categoria": "Productos Físicos",
+    "nombre": "Destapador de madera con inserto metálico",
+    "descripcion": "Acabado natural en madera dura y grabado láser personalizado de alta definición.",
+    "imagen": "assets/productos/destapador-momentos-magicos.png",
+    "precio_detal": 10.00,
+    "precio_mayor": 8.00,
+    "minimo_mayor": 6,
+    "nota_entrega": "Tiempo de entrega sujeto a cantidad y disponibilidad.",
+    "mensaje_whatsapp": "Hola AventuraCNC, me interesa el Destapador de madera con inserto metálico. Quisiera consultar disponibilidad y tiempo de entrega para la siguiente cantidad:"
+  },
+  {
+    "id": "destapador-madera-inserto",
+    "tipo": "fisico",
+    "categoria": "Productos Físicos",
+    "nombre": "Destapador de madera con souvenirs",
+    "descripcion": "Destapador de madera personalizado",
+    "imagen": "assets/productos/laser-destapador-maturin.jpg",
+    "precio_detal": 12.00,
+    "precio_mayor": 10.00,
+    "minimo_mayor": 6,
+    "nota_entrega": "Tiempo de entrega sujeto a cantidad y disponibilidad.",
+    "mensaje_whatsapp": "Hola AventuraCNC, me interesa la Tabla de picar en madera dura. Quisiera consultar disponibilidad y tiempo de entrega para la siguiente cantidad:"
+  }
+]

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Tabla de picar en madera teca con grabado láser">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="wood1" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#C27838"/>
+      <stop offset="50%" stop-color="#A65E24"/>
+      <stop offset="100%" stop-color="#8A4816"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg1)"/>
+  <g opacity="0.14" stroke="#B45309" stroke-width="1">
+    <path d="M0 60 H600 M0 120 H600 M0 180 H600 M0 240 H600 M0 300 H600 M0 360 H600"/>
+    <path d="M100 0 V420 M200 0 V420 M300 0 V420 M400 0 V420 M500 0 V420"/>
+  </g>
+  <!-- Shadow -->
+  <rect x="118" y="106" width="380" height="226" rx="22" fill="#1E293B" opacity="0.14"/>
+  <!-- Handle -->
+  <rect x="460" y="182" width="66" height="62" rx="18" fill="#92400E"/>
+  <circle cx="496" cy="213" r="10" fill="#F8FAFC"/>
+  <!-- Cutting board body -->
+  <rect x="108" y="96" width="376" height="224" rx="22" fill="url(#wood1)" stroke="#78350F" stroke-width="3"/>
+  <!-- Juice groove -->
+  <rect x="128" y="116" width="336" height="184" rx="14" fill="none" stroke="#6B2F0B" stroke-width="4" opacity="0.65"/>
+  <!-- Wood grain lines -->
+  <path d="M135 145 Q250 138 450 148" fill="none" stroke="#78350F" stroke-width="2" opacity="0.35"/>
+  <path d="M135 205 Q290 214 450 202" fill="none" stroke="#78350F" stroke-width="2" opacity="0.35"/>
+  <path d="M135 268 Q270 258 450 270" fill="none" stroke="#78350F" stroke-width="2" opacity="0.35"/>
+  <!-- Laser engraving emblem -->
+  <g transform="translate(296, 208)" fill="none" stroke="#451A03" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="52" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="44" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <path d="M-20 8 L0 -20 L20 8 Z" stroke-width="3"/>
+    <path d="M-12 8 L0 -8 L12 8" stroke-width="2.5"/>
+    <text x="0" y="28" text-anchor="middle" fill="#451A03" stroke="none" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="2">GRABADO LÁSER</text>
+  </g>
+</svg>

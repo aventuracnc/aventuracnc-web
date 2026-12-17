@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AventuraCNC: Aprende, Diseña, Fabrica. Corte con router CNC de gran formato, grabado láser de alta precisión, archivos digitales para VCarve, Aspire y LightBurn, y tutoriales en YouTube.">
+  <title>AventuraCNC | Aprende, Diseña, Fabrica</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <!-- Google Fonts: Montserrat & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos (ruta relativa para GitHub Pages) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Barra de navegación fija -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="brand" aria-label="AventuraCNC Inicio">
+        <img src="assets/logo.png" alt="AventuraCNC" class="brand__logo">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+          <li><a href="#servicios" class="nav-link">Servicios y Archivos</a></li>
+          <li><a href="#youtube" class="nav-link">YouTube</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Portada -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero__banner">
+          <img
+            src="assets/Banner.png"
+            alt="AventuraCNC — De la idea al producto"
+            class="hero__banner-img"
+          >
+        </div>
+
+        <div class="hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Router CNC · Grabado Láser · Educación</span>
+          <h1 class="hero__title">Aprende, Diseña, Fabrica</h1>
+          <p class="hero__subtitle">
+            Combinamos fabricación artesanal en madera y grabado láser de alta precisión con archivos vectoriales listos para corte y tutoriales paso a paso para impulsar tus proyectos.
+          </p>
+          <div class="hero__actions">
+            <a href="#catalogo" class="btn btn--primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+              Ver Catálogo
+            </a>
+            <a
+              href="https://www.youtube.com/@AventuraCNC"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--youtube"
+              data-config-link="youtube"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              Canal de YouTube
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__card" aria-label="Capacidades del taller">
+          <div class="hero__card-header">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Taller CNC &amp; Láser · Venezuela</span>
+          </div>
+          <ul class="workshop-specs">
+            <li>
+              <span class="spec-badge">01</span>
+              <div>
+                <strong>Router CNC Gran Formato</strong>
+                <p>Cortes limpios, letreros 3D y carpintería precisa en madera y MDF.</p>
+              </div>
+            </li>
+            <li>
+              <span class="spec-badge">02</span>
+              <div>
+                <strong>Grabado Láser de Precisión</strong>
+                <p>Personalización de piezas, regalos corporativos y lotes al mayor.</p>
+              </div>
+            </li>
+            <li>
+              <span class="spec-badge">03</span>
+              <div>
+                <strong>Vectores Probados en Taller</strong>
+                <p>Archivos optimizados para VCarve, Aspire y LightBurn listos para producir.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de Productos y Archivos (Dinámico) -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section__header">
+          <div>
+            <span class="section__eyebrow">Catálogo Dinámico</span>
+            <h2 class="section__title">Productos Físicos y Archivos Digitales</h2>
+            <p class="section__description">
+              Piezas fabricadas en nuestro taller y diseños vectoriales listos para descargar y cortar en tu máquina.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar catálogo por categoría">
+            <button type="button" class="filter-btn active" data-filter="Todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="Productos Físicos" aria-pressed="false">Productos Físicos</button>
+            <button type="button" class="filter-btn" data-filter="Archivos Digitales" aria-pressed="false">Archivos Digitales</button>
+          </div>
+        </div>
+
+        <div id="catalog-status" class="catalog-status" aria-live="polite">
+          Cargando catálogo...
+        </div>
+
+        <div id="catalog-grid" class="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- Servicios, Archivos Digitales y Comunidad -->
+    <section class="section section--alt" id="servicios">
+      <div class="container">
+        <div class="section__header section__header--centered">
+          <span class="section__eyebrow">Qué Hacemos</span>
+          <h2 class="section__title">Servicios, Archivos Digitales y Comunidad</h2>
+          <p class="section__description">
+            Acompañamos cada etapa de tu proyecto: desde la idea y el vector hasta la fabricación final o el aprendizaje en nuestra comunidad.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pilar 1 -->
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Corte CNC y Grabado Láser a Medida</h3>
+            <p class="pillar-card__text">
+              Fabricación de piezas de carpintería, letreros 3D, regalos corporativos y lotes para emprendedores con acabados limpios y repetibilidad milimétrica.
+            </p>
+          </article>
+
+          <!-- Pilar 2 -->
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <path d="M9 15l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Venta de Archivos para VCarve, Aspire y LightBurn</h3>
+            <p class="pillar-card__text">
+              Diseños probados, limpios y optimizados listos para cortar o grabar sin perder tiempo ajustando vectores ni corrigiendo nodos abiertos.
+            </p>
+          </article>
+
+          <!-- Pilar 3 (Ancla #youtube) -->
+          <article class="pillar-card pillar-card--youtube" id="youtube">
+            <div class="pillar-card__icon pillar-card__icon--youtube" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Tutoriales en YouTube</h3>
+            <p class="pillar-card__text">
+              Videos educativos gratuitos sobre técnicas de diseño, configuración de software y proyectos reales para quienes inician o quieren mejorar en el mundo CNC y láser.
+            </p>
+            <div class="pillar-card__cta">
+              <a
+                href="https://www.youtube.com/@AventuraCNC"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--youtube btn--sm"
+                data-config-link="youtube"
+              >
+                Ir al Canal de YouTube
+              </a>
+            </div>
+          </article>
+
+          <!-- Pilar 4 -->
+          <article class="pillar-card pillar-card--whatsapp">
+            <div class="pillar-card__icon pillar-card__icon--whatsapp" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.52-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Cotizaciones Personalizadas</h3>
+            <p class="pillar-card__text">
+              ¿Tienes una medida especial, un logotipo para fresar o necesitas producción por volumen? Escríbenos directo y evaluamos tu proyecto.
+            </p>
+            <div class="pillar-card__cta">
+              <a
+                href="https://wa.me/584128799308?text=Hola%20AventuraCNC%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n%20personalizada."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--sm"
+                data-whatsapp-message="Hola AventuraCNC, quisiera solicitar una cotización personalizada."
+              >
+                Cotizar por WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página / Contacto -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand brand--footer" aria-label="AventuraCNC Inicio">
+          <img src="assets/logo.png" alt="AventuraCNC" class="brand__logo brand__logo--footer">
+        </a>
+        <p class="footer__motto">Aprende, Diseña, Fabrica</p>
+        <p class="footer__location">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Taller ubicado en Venezuela
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <h3 class="footer__heading">Comunidad y Redes</h3>
+        <ul class="footer__list">
+          <li>
+            <a href="https://www.youtube.com/@AventuraCNC" target="_blank" rel="noopener noreferrer" data-config-link="youtube">
+              YouTube (@AventuraCNC) — Tutoriales y Proyectos
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/AventuraCNC/" target="_blank" rel="noopener noreferrer" data-config-link="instagram">
+              Instagram (@AventuraCNC) — Trabajos del Taller
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@aventuracnc.com" data-config-link="email">
+              Correo: <span data-config-text="email">info@aventuracnc.com</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__cta">
+        <h3 class="footer__heading">Atención Directa</h3>
+        <p class="footer__note">Consultas sobre pedidos físicos, envíos nacionales y archivos digitales.</p>
+        <a
+          href="https://wa.me/584128799308?text=Hola%20AventuraCNC%2C%20me%20gustar%C3%ADa%20ponerme%20en%20contacto%20con%20el%20taller."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--whatsapp"
+          data-whatsapp-message="Hola AventuraCNC, me gustaría ponerme en contacto con el taller."
+        >
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> AventuraCNC · Todos los derechos reservados.</p>
+        <p>Hecho para fabricación digital y comunidad maker.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    href="https://wa.me/584128799308?text=Hola%20AventuraCNC%2C%20vengo%20de%20su%20p%C3%A1gina%20web%20y%20tengo%20una%20consulta."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Contactar a AventuraCNC por WhatsApp"
+    title="Chatea con nosotros por WhatsApp"
+    data-whatsapp-message="Hola AventuraCNC, vengo de su página web y tengo una consulta."
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.86 11.86 0 0 0 5.75 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.52-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="whatsapp-float__label">WhatsApp</span>
+  </a>
+
+  <!-- Script principal (ruta relativa para GitHub Pages) -->
+  <script src="js/app.js" defer></script>
+</body>
+</html>
